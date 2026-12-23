@@ -1,0 +1,5 @@
+:HL["/guco-site/_next/static/chunks/1_ec237infajz.css","style"]
+:HC["/",""]
+:HL["/guco-site/media/guco.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"DeuGK20WBtV1wi20y-56B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
