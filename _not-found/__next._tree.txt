@@ -1,4 +1,4 @@
-:HL["/guco-site/_next/static/chunks/1_ec237infajz.css","style"]
+:HL["/_next/static/chunks/1_ec237infajz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"DeuGK20WBtV1wi20y-56B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qoLB0HiUoBBZoBxf1p3vn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
