@@ -1,5 +1,7 @@
-:HL["/_next/static/chunks/1_ec237infajz.css","style"]
+:HL["/_next/static/chunks/40gw00tm60nxj.css","style"]
 :HC["/",""]
 :HL["/media/guco.png","image"]
+:HL["/media/titulo.png","image"]
+:HL["/media/titulo-ojos.png","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"qoLB0HiUoBBZoBxf1p3vn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GEQoFLRaxELktW0pKmp7Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
